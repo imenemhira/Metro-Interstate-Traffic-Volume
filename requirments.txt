@@ -1,0 +1,11 @@
+pandas
+numpy
+dvc
+mlflow
+apache-airflow
+pydantic
+fastapi
+scikit-learn
+docker
+logging
+joblib

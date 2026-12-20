@@ -1,0 +1,17 @@
+# MLflow
+mlruns/
+mlflow.db
+
+# Saved models
+models/*.joblib
+models/*.pkl
+models/*.skops
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
